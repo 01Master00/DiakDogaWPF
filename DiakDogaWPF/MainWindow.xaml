@@ -1,0 +1,30 @@
+﻿<Window x:Class="DiakDogaWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DiakDogaWPF"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="500">
+    <Grid>
+        <TextBlock Text="Amount:" VerticalAlignment="Top" HorizontalAlignment="Right" Margin="0,10,70,0"/>
+        <TextBlock Text="Name:" VerticalAlignment="Top" HorizontalAlignment="Left" Margin="70,10,0,0"/>
+        
+        <TextBox Margin="20,40,0,0" VerticalAlignment="Top" HorizontalAlignment="Left" Width="150" Height="40" x:Name="Name" />
+        <TextBox Margin="0,40,20,0" VerticalAlignment="Top" HorizontalAlignment="Right" Width="150" Height="40" x:Name="Amount"/>
+
+        <Button VerticalAlignment="Top" HorizontalAlignment="Center" Width="100" Height="40" Margin="0,40,0,0" Content="Add" Click="Button_Click"/>
+
+        <ListBox VerticalAlignment="Top" Margin="30,100,0,0" x:Name="Lista">
+            <ListBoxItem Content="Name:Amount"/>
+        </ListBox>
+            <TextBox x:Name="Sum" Text="0" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="40,0,0,420"/>
+
+        <Button HorizontalAlignment="Right" VerticalAlignment="Top" Width="50" Height="30" Margin="0,100,0,0" Content="C" Click="C_Click"/>
+        <Button HorizontalAlignment="Right" VerticalAlignment="Top" Width="50" Height="30" Margin="0,130,0,0" Content="CE" Click="CE_Click"/>
+
+
+        
+
+    </Grid>
+</Window>
